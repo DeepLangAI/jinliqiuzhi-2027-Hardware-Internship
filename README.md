@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的电子硬件方向的实习岗位，共 57 个，每天自动更新。
 
-最近更新：2026-12-16（北京时间）
+最近更新：2026-12-17（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_hardware_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -32,15 +32,15 @@
 
 ## 目录
 
-- [嵌入式软件工程师](#嵌入式软件工程师)（19）
-- [硬件工程师](#硬件工程师)（9）
+- [嵌入式软件工程师](#嵌入式软件工程师)（20）
+- [硬件工程师](#硬件工程师)（10）
 - [系统集成](#系统集成)（6）
 - [射频工程师](#射频工程师)（4）
-- [电源工程师](#电源工程师)（4）
 - [光学工程师](#光学工程师)（3）
+- [电源工程师](#电源工程师)（3）
 - [驱动开发工程师](#驱动开发工程师)（2）
 - [PCB工程师](#pcb工程师)（1）
-- [其他](#其他)（9）
+- [其他](#其他)（8）
 
 ## 嵌入式软件工程师
 
@@ -65,11 +65,13 @@
 | 哈啰出行 | 平台研发实习生（底软与硬件）-【自动驾驶】(J21889) | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166211.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 玻色量子 | 嵌入式软件实习生 | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166098.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 安克创新 | 传感器软件实习生 | 深圳、北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165460.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 仁洁智能科技 | 实习生 28届 | 合肥 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161340.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 硬件工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 矽力杰 | 信号链-AE实习生-杭州 | 杭州 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212111.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 易思维 | 硬件开发实习生 | 杭州 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 超聚变 | 生态开发硬件工程师 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205080.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 蔚来 | 冬季实习-电子硬件开发工程师-智能硬件 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209337.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
@@ -100,15 +102,6 @@
 | 苹果 | RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen | 上海、深圳 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199970.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B0%84%E9%A2%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 汇中股份 | 研发实习生（2026） | 天津 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B0%84%E9%A2%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
-## 电源工程师
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 博世 | Power Electronics Intern_CR | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194380.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 零跑汽车 | 卓越实习生-电源硬件工程师(J18563) | 杭州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183424.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 均胜电子 | 【Intern】项目支持实习生 | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183185.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| Infineon | 实习工程师Assist VPD module test fixture design | 深圳 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1148872.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-
 ## 光学工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
@@ -116,6 +109,14 @@
 | Corning | Optical Engineering Intern | 上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1203987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 立讯技术 | 光学仿真实习生 | 东莞 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1205732.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 安克创新 | 光电系统实习生 | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165459.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+
+## 电源工程师
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 博世 | Power Electronics Intern_CR | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194380.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 零跑汽车 | 卓越实习生-电源硬件工程师(J18563) | 杭州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183424.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 均胜电子 | 【Intern】项目支持实习生 | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183185.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 驱动开发工程师
 
@@ -134,14 +135,13 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| NI | Applications Engineer Intern | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211044.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 它石智航 | 电子工程师实习 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202084.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 英搏尔 | AI实习生 | 珠海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1187477.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 观宇芯算 | 星载存储系统研发实习生 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 均胜电子 | 【Intern】软件需求实习生 | — | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183186.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 红茶移动 | 嵌入式工程师（实习/应届） | 深圳 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1152840.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 日立能源 | Internship in Traction Transformer Design Tool Implementation 80 - 100% | 大同 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1150695.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
-| 智驾新程 | 【FY26】图像调试实习生 | 上海 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1150178.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
-| 智驾新程 | 【FY26】图像调试实习生 | 上海 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1150151.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other) |
 | 卧安机器人 | 嵌入式开发实习生（MCU） | 深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%8D%95%E7%89%87%E6%9C%BA) |
 
 ## 说明
